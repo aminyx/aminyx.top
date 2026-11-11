@@ -3,9 +3,9 @@ import { chromium } from 'playwright';
 
 // locale = язык браузера: на / ждём ru, на /tg/ путь важнее en-US
 const EXPECT = {
-  '/': { lang: 'ru', locale: 'ru-RU', title: 'Аминджон Азизов — Backend / Full-stack разработчик (Python, Go)', h1: 'Аминджон Азизов' },
-  '/en/': { lang: 'en', locale: 'en-US', title: 'Aminjon Azizov — Backend / Full-stack Developer (Python, Go)', h1: 'Aminjon Azizov' },
-  '/tg/': { lang: 'tg', locale: 'en-US', title: 'Аминҷон Азизов — барноманависи Backend / Full-stack (Python, Go)', h1: 'Аминҷон Азизов' },
+  '/': { lang: 'ru', locale: 'ru-RU', title: 'aminyx — Backend / Full-stack разработчик (Python, Go)', h1: 'aminyx' },
+  '/en/': { lang: 'en', locale: 'en-US', title: 'aminyx — Backend / Full-stack Developer (Python, Go)', h1: 'aminyx' },
+  '/tg/': { lang: 'tg', locale: 'en-US', title: 'aminyx — барноманависи Backend / Full-stack (Python, Go)', h1: 'aminyx' },
 };
 
 // главная — под найм: без брифа заказчика, без снятых формулировок и ссылок на скрытые репозитории
@@ -13,7 +13,7 @@ const EXPECT = {
 const FORBIDDEN_TEXT = [/DPI/, /блокир/i, /CodeCup/i, /731\s*(автотест|automated|автотест)/i, /Google Play/, /maryam/i,
   /Написано с нуля/, /Аз сифр навишта/, /Written from scratch/, /hand-written/i];
 const FORBIDDEN_HREF = /github\.com\/aminyx\/(driftpad|sable|keelsql|lockstep|taintline|raftwood|vaultic|teamboard|pulsewire|evalgate|keyless-ci|triagent|actions-lock|keyforge|crowdpoll|mcp-devdb|ledgerline|repo-signal|citeseek|threshold|github-portfolio-factory)\b|x\.com\/itsaminyx|maryam\.best/;
-const CV = '/cv/aminjon-azizov-cv-ru.pdf';
+const CV = '/cv/aminyx-cv-ru.pdf';
 
 async function forbidden(page, where, errors) {
   const text = await page.evaluate(() => document.body.innerText + ' ' + document.title + ' ' +

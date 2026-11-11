@@ -1,11 +1,11 @@
-// PDF-резюме из scripts/cv/cv-ru.html → public/cv/aminjon-azizov-cv-ru.pdf (кнопка «Скачать резюме» на сайте)
+// PDF-резюме из scripts/cv/cv-ru.html → public/cv/aminyx-cv-ru.pdf (кнопка «Скачать резюме» на сайте)
 import { mkdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { chromium } from 'playwright';
 
 const src = resolve(import.meta.dirname, 'cv/cv-ru.html');
-const out = resolve(import.meta.dirname, '../public/cv/aminjon-azizov-cv-ru.pdf');
+const out = resolve(import.meta.dirname, '../public/cv/aminyx-cv-ru.pdf');
 mkdirSync(resolve(out, '..'), { recursive: true });
 
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || undefined });

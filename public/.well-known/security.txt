@@ -1,4 +1,4 @@
-Contact: mailto:itsaminyx@gmail.com
+Contact: mailto:support@somonvpn.tech
 Contact: https://t.me/itsaminyx
 Expires: 2027-09-01T00:00:00.000Z
 Preferred-Languages: ru, tg, en

@@ -42,7 +42,7 @@ function applyLang(next) {
 
   // на главной письмо — про вакансию, на /services/ — про проект
   const mail = $('.contact-cta a[href^="mailto:"]');
-  if (mail) mail.href = 'mailto:itsaminyx@gmail.com?subject=' + encodeURIComponent(t(page === 'svcpage' ? 'brief.subject' : 'contact.subject'));
+  if (mail) mail.href = 'mailto:support@somonvpn.tech?subject=' + encodeURIComponent(t(page === 'svcpage' ? 'brief.subject' : 'contact.subject'));
 
   renderBrief();
   window.dispatchEvent(new CustomEvent('langchange', { detail: next }));
@@ -280,7 +280,7 @@ if (brief) {
   });
   $('#brief-mail').addEventListener('click', () => {
     const b = composeBrief();
-    location.href = 'mailto:itsaminyx@gmail.com?subject=' + encodeURIComponent(t('brief.subject')) +
+    location.href = 'mailto:support@somonvpn.tech?subject=' + encodeURIComponent(t('brief.subject')) +
       '&body=' + encodeURIComponent(b.empty ? t('brief.hello') : b.text);
   });
   $('#brief-copy').addEventListener('click', () => copy(composeBrief().text));
@@ -309,7 +309,7 @@ function termPrint(text, cls) {
 
 const SECTIONS = { top: '#top', work: '#work', cases: '#work', projects: '#projects', skills: '#skills', ai: '#ai', contact: '#contact' };
 const PROJECTS = { somonvpn: '#p-somonvpn', link: '#p-link', client: '#p-client', cashtraffic: '#p-cashtraffic', cybersec: '#course', tracker: '#p-tracker', keelstore: '#p-oss', hnsw: '#p-oss' };
-const CV_URL = '/cv/aminjon-azizov-cv-ru.pdf';
+const CV_URL = '/cv/aminyx-cv-ru.pdf';
 
 function go(hash) {
   const el = $(hash);
@@ -381,14 +381,14 @@ function runCommand(raw) {
       termPrint(Object.keys(PROJECTS).join('  '));
       break;
     case 'whoami':
-      termPrint('Aminjon Azizov (aminyx), backend / full-stack developer. Python, Go, Kotlin, Rust', 'ok');
+      termPrint('aminyx, backend / full-stack developer. Python, Go, Kotlin, Rust', 'ok');
       break;
     case 'cv': case 'resume':
       location.href = CV_URL; termPrint('→ ' + CV_URL, 'ok');
       break;
     case 'contact':
       termPrint('telegram  https://t.me/itsaminyx');
-      termPrint('email     itsaminyx@gmail.com');
+      termPrint('email     support@somonvpn.tech');
       break;
     case 'palette':
       toggleTerm(false); openPalette();
@@ -477,8 +477,8 @@ function commands() {
     .forEach(([name, hash, kw]) => add('cmdk.gProjects', name, () => go(hash), kw));
   add('cmdk.gActions', t('cmdk.tg'), () => window.open('https://t.me/itsaminyx', '_blank', 'noopener'), 'telegram написать');
   add('cmdk.gActions', t('cta.cv'), () => { location.href = CV_URL; }, 'cv resume резюме pdf');
-  add('cmdk.gActions', t('cmdk.mail'), () => { location.href = 'mailto:itsaminyx@gmail.com?subject=' + encodeURIComponent(t('contact.subject')); }, 'email почта mail');
-  add('cmdk.gActions', t('cmdk.copyEmail'), () => copy('itsaminyx@gmail.com', t('toast.email')), 'copy email');
+  add('cmdk.gActions', t('cmdk.mail'), () => { location.href = 'mailto:support@somonvpn.tech?subject=' + encodeURIComponent(t('contact.subject')); }, 'email почта mail');
+  add('cmdk.gActions', t('cmdk.copyEmail'), () => copy('support@somonvpn.tech', t('toast.email')), 'copy email');
   add('cmdk.gActions', t('a11y.copyNick'), () => copy('@itsaminyx'), 'copy nick telegram');
   add('cmdk.gActions', t('cmdk.copyLink'), () => copy('https://aminyx.top/', t('toast.link')), 'copy link url');
   add('cmdk.gActions', t('a11y.theme'), () => toggleTheme(), 'theme тема dark light мавзӯъ реҷа торик равшан');

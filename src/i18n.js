@@ -1,9 +1,9 @@
 export const I18N = {
   ru: {
-    'meta.title': 'Аминджон Азизов — Backend / Full-stack разработчик (Python, Go)',
+    'meta.title': 'aminyx — Backend / Full-stack разработчик (Python, Go)',
     'meta.desc': 'AI-assisted Backend / Full-stack разработчик: Python, Go, PostgreSQL, Android. Создатель коммерческого VPN-сервиса SomonVPN. Открыт к удалённой работе.',
     'meta.ogAlt': 'Первый экран aminyx.top: имя и 3D-глобус сети Aminyx Link',
-    'svcpage.title': 'Разработка под заказ — Аминджон Азизов (Aminyx)',
+    'svcpage.title': 'Разработка под заказ — aminyx',
     'svcpage.desc': 'Telegram-боты с оплатой, бэкенд на Python и Go, сайты и личные кабинеты, Android-приложения, серверы и VPN-сервисы под ключ. Работаю вместе с AI-агентами.',
     'a11y.skip': 'К содержанию',
     'a11y.theme': 'Переключить тему',
@@ -40,7 +40,7 @@ export const I18N = {
     'craft.back': '← На главную',
 
     'hero.status': 'Открыт к удалённой работе · полная занятость',
-    'hero.h1a': 'Аминджон Азизов,',
+    'hero.h1a': 'aminyx,',
     'hero.h1b': 'разработчик',
     'hero.sub': 'Создаю и сопровождаю коммерческие продукты вместе с AI-агентами. Главный проект — SomonVPN: Android-приложение, бэкенд на Go, Telegram-боты на Python, приём платежей и автоматизированный парк серверов. Отвечаю за архитектурные решения, проверку результата и работу production.',
     'hero.c1': '1 500+ активных платных подписок в SomonVPN',
@@ -135,7 +135,7 @@ export const I18N = {
     'teaser.p': 'Проекты под ключ для заказчиков — на отдельной странице: что делаю, как работаю и короткий бриф.',
     'teaser.cta': 'Услуги для заказчиков →',
     'footer.privacy': 'Конфиденциальность',
-    'footer.copy': '© 2026 Аминджон Азизов',
+    'footer.copy': '© 2026 aminyx',
     'footer.term': 'терминал',
     'footer.top': 'Наверх',
 
@@ -259,10 +259,10 @@ export const I18N = {
   },
 
   tg: {
-    'meta.title': 'Аминҷон Азизов — барноманависи Backend / Full-stack (Python, Go)',
+    'meta.title': 'aminyx — барноманависи Backend / Full-stack (Python, Go)',
     'meta.desc': 'Барноманависи AI-assisted Backend / Full-stack: Python, Go, PostgreSQL, Android. Эҷодкори хизмати тиҷоратии VPN — SomonVPN. Ба кори фосилавӣ омодаам.',
     'meta.ogAlt': 'Экрани аввали aminyx.top: ном ва глобуси 3D-и шабакаи Aminyx Link',
-    'svcpage.title': 'Таҳия бо фармоиш — Аминҷон Азизов (Aminyx)',
+    'svcpage.title': 'Таҳия бо фармоиш — aminyx',
     'svcpage.desc': 'Ботҳои Telegram бо пардохт, бэкенд бо Python ва Go, сайтҳо ва кабинетҳои шахсӣ, барномаҳои Android, серверҳо ва хизматҳои VPN пурра. Якҷоя бо агентҳои AI кор мекунам.',
     'a11y.skip': 'Ба мундариҷа',
     'a11y.theme': 'Иваз кардани ранг',
@@ -299,7 +299,7 @@ export const I18N = {
     'craft.back': '← Ба саҳифаи асосӣ',
 
     'hero.status': 'Ба кори фосилавӣ омодаам · рӯзи пурраи корӣ',
-    'hero.h1a': 'Аминҷон Азизов,',
+    'hero.h1a': 'aminyx,',
     'hero.h1b': 'барноманавис',
     'hero.sub': 'Маҳсулоти тиҷоратиро якҷоя бо агентҳои AI месозам ва нигоҳ медорам. Лоиҳаи асосӣ — SomonVPN: барномаи Android, бэкенд бо Go, ботҳои Telegram бо Python, қабули пардохт ва парки серверҳои худкор. Барои қарорҳои меъморӣ, санҷиши натиҷа ва кори production ҷавобгарам.',
     'hero.c1': 'Зиёда аз 1 500 обунаи пулакии фаъол дар SomonVPN',
@@ -394,7 +394,7 @@ export const I18N = {
     'teaser.p': 'Лоиҳаҳои пурра барои фармоишгарон — дар саҳифаи алоҳида: чӣ кор мекунам, чӣ тавр кор мекунам ва брифи кӯтоҳ.',
     'teaser.cta': 'Хизматҳо барои фармоишгарон →',
     'footer.privacy': 'Махфият',
-    'footer.copy': '© 2026 Аминҷон Азизов',
+    'footer.copy': '© 2026 aminyx',
     'footer.term': 'терминал',
     'footer.top': 'Ба боло',
 
@@ -518,10 +518,10 @@ export const I18N = {
   },
 
   en: {
-    'meta.title': 'Aminjon Azizov — Backend / Full-stack Developer (Python, Go)',
+    'meta.title': 'aminyx — Backend / Full-stack Developer (Python, Go)',
     'meta.desc': 'AI-assisted Backend / Full-stack developer: Python, Go, PostgreSQL, Android. Creator of the commercial VPN service SomonVPN. Open to remote work.',
     'meta.ogAlt': 'The aminyx.top first screen: name and the 3D globe of the Aminyx Link network',
-    'svcpage.title': 'Development to order — Aminjon Azizov (Aminyx)',
+    'svcpage.title': 'Development to order — aminyx',
     'svcpage.desc': 'Telegram bots with payments, Python and Go backends, websites and customer dashboards, Android apps, servers and turnkey VPN services. I work together with AI agents.',
     'a11y.skip': 'Skip to content',
     'a11y.theme': 'Toggle theme',
@@ -558,7 +558,7 @@ export const I18N = {
     'craft.back': '← Back home',
 
     'hero.status': 'Open to remote work · full-time',
-    'hero.h1a': 'Aminjon Azizov,',
+    'hero.h1a': 'aminyx,',
     'hero.h1b': 'developer',
     'hero.sub': 'I build and run commercial products together with AI agents. My main project is SomonVPN: an Android app, a Go backend, Python Telegram bots, payments and an automated server fleet. I’m responsible for architecture decisions, verifying the result and keeping production running.',
     'hero.c1': '1,500+ active paid subscriptions in SomonVPN',
@@ -653,7 +653,7 @@ export const I18N = {
     'teaser.p': 'Turnkey projects for clients are on a separate page: what I do, how I work and a short brief.',
     'teaser.cta': 'Services for clients →',
     'footer.privacy': 'Privacy',
-    'footer.copy': '© 2026 Aminjon Azizov',
+    'footer.copy': '© 2026 aminyx',
     'footer.term': 'terminal',
     'footer.top': 'Back to top',
 
